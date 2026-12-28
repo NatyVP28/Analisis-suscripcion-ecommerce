@@ -1,8 +1,8 @@
-# 🛵 RappiPlus: de datos a decisiones de negocio
+# 🛒 Suscripción e-commerce LATAM: de datos a decisiones de negocio
 
-Análisis de punta a punta del servicio de suscripción **RappiPlus**: desde la limpieza de datos crudos hasta un dashboard en Power BI, pasando por análisis de rentabilidad, funnel de conversión, retención por cohortes y un test A/B.
+Análisis de punta a punta de un **servicio de suscripción de e-commerce** en Colombia, México y Argentina: desde la limpieza de datos crudos hasta un dashboard en Power BI, pasando por análisis de rentabilidad, funnel de conversión, retención por cohortes y un test A/B.
 
-> **Nota sobre los datos:** este es un caso de estudio académico con **datos simulados**. "RappiPlus" se usa solo como escenario de negocio: las cifras no provienen de Rappi ni representan su desempeño real.
+> **Nota sobre los datos:** este es un caso de estudio académico con **datos simulados** de un servicio ficticio. Las cifras no corresponden a ninguna empresa real. Los archivos fuente conservan el nombre con el que los publicó el programa de formación (`rappiplus_*.csv`).
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
@@ -14,7 +14,7 @@ Análisis de punta a punta del servicio de suscripción **RappiPlus**: desde la 
 
 ## 🎯 Objetivo
 
-Evaluar el desempeño de RappiPlus y responder cinco preguntas de negocio con datos:
+Evaluar el desempeño del servicio de suscripción y responder cinco preguntas de negocio con datos:
 
 | # | Pregunta | Herramienta |
 |---|----------|-------------|
@@ -31,9 +31,9 @@ Evaluar el desempeño de RappiPlus y responder cinco preguntas de negocio con da
 
 ```
 ├── README.md
-├── Proyecto_Rappi Plus.ipynb      # Limpieza, KPIs, funnel, cohortes y test A/B
-├── Visualización_Rappi Plus.pbix  # Dashboard interactivo en Power BI
-└── images/                        # Capturas del dashboard
+├── analisis_suscripcion_ecommerce.ipynb  # Limpieza, KPIs, funnel, cohortes y test A/B
+├── dashboard_suscripcion_ecommerce.pbix  # Dashboard interactivo en Power BI
+└── images/                               # Capturas del dashboard
 ```
 
 ---
@@ -134,7 +134,7 @@ Cerca de 2 de cada 3 usuarios siguen activos en la tercera semana, con un compor
 
 ## 📈 Dashboard en Power BI
 
-El archivo `Visualización_Rappi Plus.pbix` contiene un modelo con las tablas `orders`, `catalog`, `marketing` y una dimensión de fechas (`Dim_Fecha`), y tres páginas:
+El archivo `dashboard_suscripcion_ecommerce.pbix` contiene un modelo con las tablas `orders`, `catalog`, `marketing` y una dimensión de fechas (`Dim_Fecha`), y tres páginas:
 
 ### 1. Resumen ejecutivo
 Tarjetas de revenue, ganancia y gasto en marketing; evolución mensual de revenue y ganancia; ventas acumuladas (YTD); revenue y ganancia por categoría de producto.
@@ -173,12 +173,12 @@ Tabla a nivel de pedido con descuentos, revenue, costo y ganancia.
 
 ```bash
 pip install pandas numpy matplotlib seaborn scipy sqlalchemy psycopg2-binary jupyter
-jupyter notebook "Proyecto_Rappi Plus.ipynb"
+jupyter notebook analisis_suscripcion_ecommerce.ipynb
 ```
 
-> Los análisis de funnel y cohortes usan una base de datos PostgreSQL de práctica que requiere credenciales de acceso.
+> Los CSV se descargan desde URLs públicas incluidas en el notebook. Los análisis de funnel y cohortes usan una base de datos PostgreSQL de práctica que requiere credenciales de acceso.
 
-Para el dashboard, abre `Visualización_Rappi Plus.pbix` con [Power BI Desktop](https://powerbi.microsoft.com/desktop/).
+Para el dashboard, abre `dashboard_suscripcion_ecommerce.pbix` con [Power BI Desktop](https://powerbi.microsoft.com/desktop/).
 
 ---
 
